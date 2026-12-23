@@ -307,10 +307,6 @@
                         </executions>
                     </plugin>
                     <plugin>
-                        <artifactId>maven-resources-plugin</artifactId>
-                        <version>${plug.version.resources}</version>
-                    </plugin>
-                    <plugin>
                         <artifactId>maven-site-plugin</artifactId>
                         <version>${plug.version.site}</version>
                     </plugin>
